@@ -8,7 +8,9 @@ I build AI tools around real workflows: connect the pieces, test what happens wh
 
 ## Start here: Provider Launch Desk
 
-A bank wants to add a second provider for its support chatbot. Both providers answer all 12 test tickets, but only one asks a human to handle a reported unauthorized purchase. I built a launch-review tool that catches the missed handoff, recommends **HOLD**, and exports the evidence behind the decision.
+I built a tool that checks whether an AI chatbot does the right thing, not just whether it replies.
+
+In the demo, a bank needs to handle more support chats, so it tests a second service that can run the same chatbot. It gives both services the same message: **“I didn’t make this $649 purchase.”** Both reply, but only the current service flags the case for the fraud team. My tool catches that missing flag and shows why the bank should **keep using the current service and not send customers to the new one yet**.
 
 **[Watch the 83-second walkthrough](https://devothamgn321.github.io/provider-launch-desk/watch.html) · [Try the demo](https://devothamgn321.github.io/provider-launch-desk/) · [Read the code](https://github.com/devothamgn321/provider-launch-desk)**
 
